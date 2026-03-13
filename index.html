@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng. Peter B. Kostandy | Software Engineer</title>
+  <meta name="description" content="Portfolio of Eng. Peter B. Kostandy, Software Engineer / Web Developer." />
+
+  <script>
+    tailwind = { config: { darkMode: 'class' } };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-sand text-ink dark:bg-ink dark:text-sand">
+  <!-- Background accents -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/70 dark:bg-black/30 border-b border-black/5 dark:border-white/10">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="font-bold text-lg tracking-tight">Peter Kostandy</a>
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a class="nav-link" href="#about" data-i18n="nav_about">About</a>
+        <a class="nav-link" href="#skills" data-i18n="nav_skills">Skills</a>
+        <a class="nav-link" href="#experience" data-i18n="nav_experience">Experience</a>
+        <a class="nav-link" href="#projects" data-i18n="nav_projects">Projects</a>
+        <a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="langToggle" class="btn-ghost" type="button">AR</button>
+        <button id="themeToggle" class="btn-ghost flex items-center gap-2" type="button" aria-label="Toggle dark mode">
+          <span class="theme-icon">☾</span>
+          <span class="theme-text">Dark</span>
+        </button>
+        <button id="menuToggle" class="md:hidden btn-ghost" type="button" aria-label="Toggle menu">≡</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-6 pb-4">
+      <div class="flex flex-col gap-3 text-sm font-medium">
+        <a class="nav-link" href="#about" data-i18n="nav_about">About</a>
+        <a class="nav-link" href="#skills" data-i18n="nav_skills">Skills</a>
+        <a class="nav-link" href="#experience" data-i18n="nav_experience">Experience</a>
+        <a class="nav-link" href="#projects" data-i18n="nav_projects">Projects</a>
+        <a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28" id="home">
+    <!-- Hero -->
+    <section class="container mx-auto px-6 pb-16">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight text-gradient" data-i18n="hero_name">Eng. Peter B. Kostandy</h1>
+          <p class="text-lg md:text-xl text-muted mt-3" data-i18n="hero_title">Software Engineer / Web Developer</p>
+          <p class="mt-5 text-base md:text-lg max-w-xl" data-i18n="hero_tagline">
+            Passionate software engineer with experience in building modern web applications.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a class="btn-primary" href="https://www.linkedin.com/in/peterkostandy/" target="_blank" rel="noopener" data-i18n="hero_btn_linkedin">LinkedIn</a>
+            <a class="btn-secondary" href="mailto:peter.bassem.kostandy@gmail.com" data-i18n="hero_btn_email">Email</a>
+            <a class="btn-ghost" href="#contact" data-i18n="hero_btn_contact">Contact</a>
+          </div>
+        </div>
+        <div class="reveal flex justify-center md:justify-end">
+          <div class="profile-wrap">
+            <img src="images/profile.jpg" alt="Profile" class="profile-img" />
+            <div class="profile-ring"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container mx-auto px-6">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="about_title">About</h2>
+          <p class="section-sub" data-i18n="about_sub">A quick professional summary</p>
+        </div>
+        <div class="card reveal">
+          <p data-i18n="about_text">
+            Passionate software engineer with experience in building modern web applications. Skilled in JavaScript, Python, HTML, CSS, and React.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container mx-auto px-6">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="skills_title">Skills</h2>
+          <p class="section-sub" data-i18n="skills_sub">Tools and technologies I use</p>
+        </div>
+        <div id="skillsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container mx-auto px-6">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="exp_title">Experience</h2>
+          <p class="section-sub" data-i18n="exp_sub">Professional timeline</p>
+        </div>
+        <div id="timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container mx-auto px-6">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="projects_title">Projects</h2>
+          <p class="section-sub" data-i18n="projects_sub">Highlighted work and case studies</p>
+        </div>
+        <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container mx-auto px-6">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="contact_title">Contact</h2>
+          <p class="section-sub" data-i18n="contact_sub">Let’s build something great</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-6">
+          <div class="card reveal">
+            <h3 class="text-xl font-semibold" data-i18n="contact_info_title">Contact Info</h3>
+            <ul class="mt-4 space-y-2 text-muted">
+              <li><span class="font-medium" data-i18n="contact_email">Email:</span> <a class="link" href="mailto:peter.bassem.kostandy@gmail.com">peter.bassem.kostandy@gmail.com</a></li>
+              <li><span class="font-medium" data-i18n="contact_linkedin">LinkedIn:</span> <a class="link" href="https://www.linkedin.com/in/peterkostandy/" target="_blank" rel="noopener">peterkostandy</a></li>
+              <li><span class="font-medium" data-i18n="contact_website">Website:</span> <a class="link" href="https://peterkostandy.com/" target="_blank" rel="noopener">peterkostandy.com</a></li>
+            </ul>
+          </div>
+          <form class="card reveal" action="#" method="post">
+            <div class="grid gap-4">
+              <div>
+                <label class="label" for="name" data-i18n="contact_name">Name</label>
+                <input class="input" id="name" name="name" type="text" placeholder="John Doe" />
+              </div>
+              <div>
+                <label class="label" for="email" data-i18n="contact_email_label">Email</label>
+                <input class="input" id="email" name="email" type="email" placeholder="you@example.com" />
+              </div>
+              <div>
+                <label class="label" for="message" data-i18n="contact_message">Message</label>
+                <textarea class="input" id="message" name="message" rows="4" placeholder="Tell me about your project"></textarea>
+              </div>
+              <button class="btn-primary w-full" type="submit" data-i18n="contact_send">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-12 border-t border-black/5 dark:border-white/10">
+    <div class="container mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-muted" data-i18n="footer_copy">© 2026 Eng. Peter B. Kostandy. All rights reserved.</p>
+      <div class="flex gap-4 text-sm">
+        <a class="link" href="https://www.linkedin.com/in/peterkostandy/" target="_blank" rel="noopener" data-i18n="footer_linkedin">LinkedIn</a>
+        <a class="link" href="https://github.com/" target="_blank" rel="noopener" data-i18n="footer_github">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
